@@ -4197,7 +4197,7 @@ namespace Flow.Launcher.Plugin.QuickSSH
         /// <list type="bullet">
         ///   <item><c>user@host</c> — contains an at-sign</item>
         ///   <item><c>-p 22 user@host</c> — starts with a dash (SSH option flag)</item>
-        ///   <item><c>10.100.100.110</c> or <c>myserver.example.com</c> — bare hostname / IP
+        ///   <item><c>192.0.2.110</c> or <c>myserver.example.com</c> — bare hostname / IP
         ///   (only hostname-safe characters, at least one dot)</item>
         /// </list>
         /// </summary>

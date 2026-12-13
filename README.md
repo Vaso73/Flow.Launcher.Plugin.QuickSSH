@@ -47,6 +47,8 @@ Type `ssh` to open a focused menu with **Profiles**, **Actions**, **Tools**, and
 
 ## Quick start
 
+QuickSSH examples use documentation-only addresses such as `192.0.2.10`. Replace them with the address of your own SSH server.
+
 | Command | Purpose |
 |---|---|
 | `ssh` | Open the main QuickSSH menu |
