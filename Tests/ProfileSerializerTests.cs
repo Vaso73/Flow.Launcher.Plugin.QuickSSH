@@ -305,7 +305,7 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
             var original = new SshProfile
             {
                 Type = "scp",
-                HostName = "10.100.100.241",
+                HostName = "192.0.2.241",
                 User = "root",
                 Source = @"C:\web\index.html",
                 Target = "/var/www/html/index.html"
@@ -314,7 +314,7 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
             var text = ProfileSerializer.Serialize(profiles);
             var restored = ProfileSerializer.Deserialize(text);
 
-            Assert.Equal("10.100.100.241", restored["upload"].HostName);
+            Assert.Equal("192.0.2.241", restored["upload"].HostName);
             Assert.Equal("root", restored["upload"].User);
         }
 
@@ -326,14 +326,14 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
             // README example:
             //   Host Homepage-Upload
             //       Type scp
-            //       HostName 10.100.100.241
+            //       HostName 192.0.2.241
             //       User root
             //       Source "C:\web\index.html"
             //       Target "/var/www/html/index.html"
             var original = new SshProfile
             {
                 Type = "scp",
-                HostName = "10.100.100.241",
+                HostName = "192.0.2.241",
                 User = "root",
                 Source = @"C:\web\index.html",
                 Target = "/var/www/html/index.html"
@@ -346,7 +346,7 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
 
             Assert.StartsWith("scp", cmd);
             // Remote target must include user@host: prefix — built from canonical structured fields
-            Assert.Contains("root@10.100.100.241:/var/www/html/index.html", cmd);
+            Assert.Contains("root@192.0.2.241:/var/www/html/index.html", cmd);
         }
 
         [Fact]

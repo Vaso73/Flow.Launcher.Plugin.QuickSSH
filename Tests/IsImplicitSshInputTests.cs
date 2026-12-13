@@ -26,7 +26,7 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
         [Fact]
         public void ImplicitSsh_UserAtHost_ReturnsTrue()
         {
-            Assert.True(QuickSsh.IsImplicitSshInput("root@10.100.100.110"));
+            Assert.True(QuickSsh.IsImplicitSshInput("root@192.0.2.110"));
         }
 
         [Fact]
@@ -40,13 +40,13 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
         [Fact]
         public void ImplicitSsh_DashP_ReturnsTrue()
         {
-            Assert.True(QuickSsh.IsImplicitSshInput("-p 22 root@10.100.100.110"));
+            Assert.True(QuickSsh.IsImplicitSshInput("-p 22 root@192.0.2.110"));
         }
 
         [Fact]
         public void ImplicitSsh_DashI_ReturnsTrue()
         {
-            Assert.True(QuickSsh.IsImplicitSshInput("-i \"C:\\Users\\info\\.ssh\\private_key\" -o IdentitiesOnly=yes root@10.100.100.110"));
+            Assert.True(QuickSsh.IsImplicitSshInput("-i \"C:\\Users\\info\\.ssh\\private_key\" -o IdentitiesOnly=yes root@192.0.2.110"));
         }
 
         [Fact]
@@ -60,7 +60,7 @@ namespace Flow.Launcher.Plugin.QuickSSH.Tests
         [Fact]
         public void ImplicitSsh_BareIp_ReturnsTrue()
         {
-            Assert.True(QuickSsh.IsImplicitSshInput("10.100.100.110"));
+            Assert.True(QuickSsh.IsImplicitSshInput("192.0.2.110"));
         }
 
         [Fact]
